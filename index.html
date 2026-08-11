@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zev Schachter BJJ — Brazilian Jiu Jitsu for Yeshivot in Israel</title>
+  <meta name="description" content="Brazilian Jiu Jitsu programs for English-speaking yeshivot in Israel. I bring the mats — you bring the room. Run by a competitor training with the Israeli national team.">
+  <meta property="og:title" content="Zev Schachter BJJ — Brazilian Jiu Jitsu for Yeshivot in Israel">
+  <meta property="og:description" content="Brazilian Jiu Jitsu programs for English-speaking yeshivot in Israel. I bring the mats — you bring the room. Run by a competitor training with the Israeli national team.">
+  <meta property="og:image" content="/img/og-image.jpg">
+  <meta property="og:type" content="website">
+  <!-- TODO: set canonical once domain is chosen
+  <link rel="canonical" href="https://EXAMPLE.com/">
+  -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="/styles.css" as="style">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Inter:wght@400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  </noscript>
+</head>
+<body>
+  <main>
+    <!-- HERO: scroll-scrub showpiece. When zevnaftoli-hero.jpg is supplied:
+         cwebp -q 82 zevnaftoli-hero.jpg -o img/hero.webp
+         and copy/optimize JPEG as img/hero.jpg (hero under 350KB). -->
+    <section class="hero-track" aria-label="Hero">
+      <div class="hero-sticky">
+        <div class="hero-media" aria-hidden="false">
+          <picture>
+            <source srcset="/img/hero.webp" type="image/webp">
+            <img
+              class="hero-img"
+              src="/img/hero.jpg"
+              alt="Zev Schachter smiling while applying an armlock during jiu jitsu training."
+              width="1600"
+              height="1067"
+              fetchpriority="high"
+              decoding="async"
+              onerror="this.closest('.hero-media').classList.add('is-fallback')">
+          </picture>
+          <div class="hero-fallback" aria-hidden="true"></div>
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">ZEV SCHACHTER · BRAZILIAN JIU JITSU</p>
+          <h1 class="hero-tagline" data-scrub-tagline>
+            <span class="hero-line">I bring the mats.</span>
+            <span class="hero-line">You bring the room.</span>
+          </h1>
+          <p class="hero-sub">BJJ programs for English-speaking yeshivot in Israel.</p>
+          <a class="btn btn-primary hero-cta" href="#contact" data-hero-cta>Set up a trial class</a>
+        </div>
+
+        <div class="scroll-cue" data-scroll-cue aria-hidden="true">
+          <span class="scroll-cue-line"></span>
+          <span class="scroll-cue-label">Scroll</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO I AM -->
+    <section class="section section-light" id="who">
+      <div class="container who-grid">
+        <div class="who-photo">
+          <!-- TODO: replace with img/portrait.webp (+ JPEG fallback) when supplied -->
+          <div class="photo-placeholder" role="img" aria-label="Portrait placeholder">
+            <span>Portrait</span>
+          </div>
+        </div>
+        <div class="who-copy">
+          <p class="eyebrow">WHO I AM</p>
+          <h2>A few years ahead of your bochurim, on the same derech.</h2>
+          <div class="prose">
+            <p>I learned in yeshiva in Eretz Yisroel, and spent a year as a dorm counselor at Waterbury Mesivta — where between giving a chabura on Pirkei Avos, I trained at Nova União under Professor Danilo Sherman. I know what the year in Israel is. I know what dorm energy on a motzei Shabbos looks like.</p>
+            <p>I've trained martial arts since I was 14 — Krav Maga, MMA, and Brazilian Jiu Jitsu at 10th Planet, ATOS Jerusalem, and Nova União Waterbury. Today I train with ATOS Jerusalem and the Israeli national team.</p>
+            <p>I'm not an outside vendor. I'm a ben Torah who happens to compete at the highest level — and I built this program for the olam I came from.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY BJJ -->
+    <section class="section section-dark" id="why">
+      <div class="container container-narrow">
+        <p class="eyebrow">WHY IT WORKS</p>
+        <h2>Mussar on the mat.</h2>
+        <div class="prose">
+          <p>Bochurim carry real energy and real stress. Jiu Jitsu channels both into discipline, humility, and physical confidence — in a structured, supervised setting inside your own walls. You tap, you learn, you get back up. No co-ed gym. No outside environment. No travel.</p>
+          <p>And for your program, it's something to tell parents: a weekly BJJ class run by a competitor training with the Israeli national team. That goes in your marketing materials, not just your schedule.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section-light" id="how">
+      <div class="container">
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2>You give me a room. That's it.</h2>
+        <ol class="steps">
+          <li class="step" data-fade-step>
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3 class="step-title">The room</h3>
+            <p class="step-body">Any open hall, dining room after seder, or basement works.</p>
+          </li>
+          <li class="step" data-fade-step>
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3 class="step-title">The mats</h3>
+            <p class="step-body">I bring professional mats and all equipment. You buy nothing.</p>
+          </li>
+          <li class="step" data-fade-step>
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3 class="step-title">The schedule</h3>
+            <p class="step-body">Built around your seder: night seder alternative, Friday morning, or bein hazmanim.</p>
+          </li>
+          <li class="step" data-fade-step>
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3 class="step-title">The class</h3>
+            <p class="step-body">Gi or no-gi, beginner-friendly, every fitness level. Structured, technique-first.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS -->
+    <section class="section section-dark section-credentials" id="background">
+      <div class="container">
+        <p class="eyebrow">BACKGROUND</p>
+        <ul class="cred-list">
+          <li>10+ years martial arts</li>
+          <li>Krav Maga &amp; MMA</li>
+          <li>ATOS Jerusalem</li>
+          <li>Nova União Waterbury</li>
+          <li>Israeli national team training</li>
+        </ul>
+        <p class="cred-note">Trained under Professor Danilo Sherman, Nova União.</p>
+      </div>
+    </section>
+
+    <!-- SAFETY -->
+    <section class="section section-light" id="safety">
+      <div class="container container-narrow">
+        <p class="eyebrow">SAFETY</p>
+        <h2>Structured. Supervised. Injury-conscious.</h2>
+        <div class="prose">
+          <p>Every class opens with a full warm-up and runs technique-first. Beginners drill controlled positions long before anything live, and all sparring is supervised and matched by size and experience. <span class="todo-stub">[TODO — one sentence on insurance/liability coverage: Zev to supply the actual arrangement before launch.]</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-dark section-contact" id="contact">
+      <div class="container container-narrow contact-inner">
+        <h2 class="contact-headline">Let's set up a trial class.</h2>
+        <p class="contact-sub">One class. Your bochurim will tell you the rest.</p>
+        <div class="contact-actions">
+          <!-- TODO: replace with https://wa.me/[Zev's number] -->
+          <a class="btn btn-primary" href="#" aria-disabled="true" data-todo-link="whatsapp">WhatsApp me <span class="todo-badge">TODO</span></a>
+          <!-- TODO: replace with mailto:[Zev's email] -->
+          <a class="btn btn-secondary" href="#" aria-disabled="true" data-todo-link="email">Email <span class="todo-badge">TODO</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Zev Schachter · Jerusalem · Serving English-speaking yeshivot across Israel</p>
+      <p class="copyright">&copy; <span data-year>2026</span> Zev Schachter</p>
+    </div>
+  </footer>
+
+  <a class="mobile-sticky-cta" href="#contact" data-mobile-cta hidden>Set up a trial class</a>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>
