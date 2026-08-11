@@ -22,17 +22,28 @@ Deno.serve(async (req) => {
     showDirListing: false,
   });
   const secured = withSecurityHeaders(response);
-  const contentType = secured.headers.get("content-type") || "";
+  const headers = new Headers(secured.headers);
+  const contentType = headers.get("content-type") || "";
+  const path = url.pathname;
 
   if (contentType.includes("text/html")) {
-    const headers = new Headers(secured.headers);
     headers.set("Cache-Control", "no-cache, must-revalidate");
-    return new Response(secured.body, {
-      status: secured.status,
-      statusText: secured.statusText,
-      headers,
-    });
+  } else if (
+    path.endsWith(".css") ||
+    path.endsWith(".js") ||
+    path.endsWith(".svg") ||
+    path.endsWith(".webp") ||
+    path.endsWith(".jpg") ||
+    path.endsWith(".jpeg") ||
+    path.endsWith(".png") ||
+    path.endsWith(".woff2")
+  ) {
+    headers.set("Cache-Control", "public, max-age=86400");
   }
 
-  return secured;
+  return new Response(secured.body, {
+    status: secured.status,
+    statusText: secured.statusText,
+    headers,
+  });
 });

@@ -2,7 +2,8 @@
   --ink: #101318;
   --cream: #F5F2EA;
   --accent: #EF9F27;
-  --accent-deep: #BA7517;
+  /* Spec patch amber #BA7517 fails AA on cream at 13px; deepened for 4.5:1+ */
+  --accent-deep: #8A560F;
   --muted: #8A8880;
   --muted-dark: #9AA0A8;
   --section-pad: clamp(4.5rem, 10vw, 7.5rem);
